@@ -374,7 +374,7 @@ jobs:
         uses: ./.github/actions/prepare-docker-binaries
 
       - name: Setup Docker environment
-        uses: firestoned/github-actions/docker/setup-docker@e034489c3a17ffaaaf7f8fb799156ce768d899d5 # v1.3.9
+        uses: firestoned/github-actions/docker/setup-docker@a85380cadeed1b645728d93e539ad15f4e1f7b47 # v1.4.1
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
 
