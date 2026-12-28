@@ -69,7 +69,7 @@ jobs:
       # makes that install a no-op. The fuzz crate is its own workspace, so its
       # build directory is fuzz/target, not target/.
       - name: Cache cargo dependencies
-        uses: firestoned/github-actions/rust/cache-cargo@f52366c4f57f0110012035ac1bcd0bee4075b3e9 # v1.4.0
+        uses: firestoned/github-actions/rust/cache-cargo@a85380cadeed1b645728d93e539ad15f4e1f7b47 # v1.4.1
         with:
           save-if: ${{ github.ref == 'refs/heads/main' }}
           workspaces: fuzz -> target
